@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Simple Sign Up</title>
+
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #044263b7;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+    }
+
+    .box {
+      background: rgba(145, 187, 242, 0.828);
+      padding: 20px;
+      width: 280px;
+      border-radius: 5px;
+    }
+
+    h2 {
+      text-align: center;
+    }
+
+    label {
+      display: block;
+      margin-top: 10px;
+    }
+
+    input {
+      width: 100%;
+      padding: 6px;
+      margin-top: 5px;
+      box-sizing: border-box;
+    }
+
+    output {
+      display: block;
+      margin-top: 5px;
+      font-weight: bold;
+    }
+
+    button {
+      margin-top: 15px;
+      width: 100%;
+      padding: 8px;
+      background: rgba(0, 0, 0, 0.463);
+      color: rgb(255, 255, 255);
+      border: none;
+      cursor: pointer;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="box">
+    <h2>Sign Up</h2>
+
+    <form>
+      <label>Name</label>
+      <input type="text" required>
+
+      <label>Date of Birth</label>
+      <input type="date" required>
+
+      <label>Age</label>
+      <input type="range" min="10" max="100" value="18"
+             oninput="ageValue.value = this.value">
+      <output id="ageValue">18</output>
+
+      <label>Email</label>
+      <input type="email" required>
+
+      <label>website</label>
+      <input type="Website"required>
+
+      <button type="submit">Sign Up</button>
+    </form>
+  </div>
+
+</body>
+</html>
